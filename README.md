@@ -1,12 +1,26 @@
-# React + Vite
+🌤️ Weather App
+A simple React-based Weather App that allows users to check real-time weather conditions for any city around the world.
+It was built to practice React components, API integration, and state management using hooks.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+🌍 Search weather by city name
+🌡️ Displays temperature, humidity, and weather conditions
+🌈 Dynamic weather icons based on conditions (sunny, cloudy, rain, etc.)
+⚡ Fetches live data from a public OpenWeatherMap API
 
-Currently, two official plugins are available:
+🧠 What I Learned
+How to use React Hooks (useState, useEffect)
+Making API calls with fetch() or axios
+Managing and displaying asynchronous data
+Handling user input and conditional rendering
+Styling a React app with Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+💻 Technologies Used
+React.js (Vite or Create React App)
+JavaScript (ES6)
+Tailwind CSS 
+OpenWeatherMap API
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🌐 Live Demo
+👉 View Live App
+https://yogeshnaru.github.io/weatherApp/
